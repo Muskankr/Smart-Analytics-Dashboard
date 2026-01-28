@@ -1,0 +1,108 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f4f6f8;
+}
+
+h1 {
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 180px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.controls {
+  margin-bottom: 15px;
+}
+
+.controls input {
+  padding: 8px;
+  width: 200px;
+}
+
+.controls button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.high {
+  background-color: #ffd6d6;
+}
+
+.medium {
+  background-color: #fff2cc;
+}
+
+.low {
+  background-color: #d6ffd6;
+}
+
+#noData {
+  margin-top: 10px;
+  color: red;
+  display: none;
+}
+
+button {
+    border-radius: 0.4rem;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: rgb(75, 5, 5);
+}
+
+input{
+    border-radius: 0.3rem;;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+thead{
+    background: #f0f2f5;
+}
+
+tbody tr:hover {
+    background: #f9f9f9;
+}
+
+body{
+    max-width: 1100px;
+    margin: auto;
+}
+
+  

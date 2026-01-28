@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Analytics Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Smart Analytics Dashboard</h1>
+
+
+  <div class="cards">
+    <div class="card">
+      <h3>Total Records:</h3>
+      <p id="total">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Alerts:</h3>
+      <p id="alerts">0</p>
+    </div>
+
+    <div class="card" id="status">
+      <h3>Status:</h3>
+      <p id="statusValue">Normal</p>
+    </div>
+
+    <div class="card" id="risk">
+      <h3>Risk Level:</h3>
+      <p id="riskValue">Low</p>
+    </div>
+  </div>
+  <h2>Recent Activities</h2>
+  
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search by ID, status or risk" />
+    <button id="sortRiskBtn">Sort by Risk</button>
+  </div>
+
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Status</th>
+        <th>Risk</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <p id="noData">No records found</p>
+
+  <h2>Risk Distribution</h2>
+  <canvas id="riskChart" width="400" height="200"></canvas>
+
+
+  <script src="data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
